@@ -14,7 +14,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@fastify/static": "^10.1.2",
+    "@fastify/static": "^10.1.12",
     "@fastify/type-provider-typebox": "^6.1.0",
     "@pr0gbarz/contracts": "^2.0.0",
     "@pr0gbarz/database": "^2.0.0",
